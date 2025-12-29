@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Readoly | AI-Supported E-Library</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fbf2e6;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #7a3e3e, #a45a52);
+      color: #fff;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: auto;
+    }
+    nav {
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      margin: 0;
+      padding: 15px;
+      flex-wrap: wrap;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: #7a3e3e;
+      font-weight: 600;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      color: #7a3e3e;
+      margin-bottom: 40px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(122,62,62,0.15);
+    }
+    .card h3 {
+      color: #7a3e3e;
+      margin-top: 0;
+    }
+    footer {
+      background: #111827;
+      color: #fff;
+      text-align: center;
+      padding: 30px 15px;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #a5b4fc;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+
+<header id="home">
+  <h1>Readoly</h1>
+  <p>An AI-Supported E-Library Application that enhances digital reading through intelligent summaries, quizzes, and personalized learning support.</p>
+</header>
+
+<nav>
+  <ul class="nav-links">
+    <li><a href="#home"><i class="bi bi-house"></i> Home</a></li>
+    <li><a href="#about"><i class="bi bi-info-circle"></i> About</a></li>
+    <li><a href="#features"><i class="bi bi-grid"></i> Features</a></li>
+    <li><a href="#technology"><i class="bi bi-cpu"></i> Technology</a></li>
+    <li><a href="#testing"><i class="bi bi-clipboard-check"></i> Testing</a></li>
+    <li><a href="#team"><i class="bi bi-people"></i> Team</a></li>
+  </ul>
+</nav>
+
+<section id="about">
+  <h2><i class="bi bi-info-circle"></i> About the Project</h2>
+  <p>
+    Readoly is an AI-supported e-library mobile application developed as a Senior Project at the University of Bahrain. The project addresses common challenges faced by readers such as low engagement, poor comprehension, and difficulty retaining information when using traditional e-libraries.
+  </p>
+  <p>
+    By integrating artificial intelligence into the reading process, Readoly transforms passive reading into an interactive learning experience. Users can upload PDF books, access free open-source titles, and use AI-powered tools to generate summaries, quizzes, and custom explanations directly from the content they are reading.
+  </p>
+</section>
+
+<section id="features">
+  <h2><i class="bi bi-grid"></i> Key Features</h2>
+  <div class="grid">
+    <div class="card"><h3> User Authentication</h3><p>Secure sign-up, login, and password recovery using Firebase Authentication.</p></div>
+    <div class="card"><h3> Personal Bookshelf</h3><p>Upload PDFs, manage books, and organize a personal digital library.</p></div>
+    <div class="card"><h3> AI Summaries</h3><p>Generate concise summaries from selected page ranges to save reading time.</p></div>
+    <div class="card"><h3> AI Quizzes</h3><p>Create quizzes automatically to help users review and test their understanding.</p></div>
+    <div class="card"><h3> Custom AI Prompts</h3><p>Ask questions and receive AI-generated explanations based on book content.</p></div>
+    <div class="card"><h3> Reading Progress Tracking</h3><p>The system automatically saves the last-read page for seamless continuation.</p></div>
+  </div>
+</section>
+
+<section id="technology">
+  <h2><i class="bi bi-cpu"></i> System Architecture & Technology</h2>
+  <div class="grid">
+    <div class="card"><h3>Frontend</h3><p>Developed using FlutterFlow to support Android, iOS, and Web platforms.</p></div>
+    <div class="card"><h3>Backend</h3><p>Firebase is used for authentication, database management, and cloud storage.</p></div>
+    <div class="card"><h3>AI Integration</h3><p>OpenRouter API connects the system to advanced AI language models.</p></div>
+  </div>
+</section>
+
+<section id="testing">
+  <h2><i class="bi bi-clipboard-check"></i> Testing & Evaluation</h2>
+  <p>
+    Readoly underwent extensive functionality testing covering user authentication, book management, AI content generation, search features, and reading progress tracking. All test cases produced the expected results, confirming system reliability and usability.
+  </p>
+</section>
+
+<section id="team">
+  <h2><i class="bi bi-people"></i> Project Team</h2>
+  <div class="grid">
+    <div class="card"><h3>Ali Yusuf Ahmed Albasri</h3><p>ID: 202008401</p></div>
+    <div class="card"><h3>Sajjad Abbas Ali Juma</h3><p>ID: 202005142</p></div>
+    <div class="card"><h3>Sayed Qassim Mohamed</h3><p>ID: 202006297</p></div>
+  </div>
+  <p style="text-align:center;margin-top:30px;">Supervisor: <strong>Dr. Yaqoob Salman Mohamed Alslais</strong></p>
+</section>
+
+
+
+<footer>
+  <p>University of Bahrain – College of Information Technology</p>
+  <p>ITIS 499 Senior Project | Academic Year 2025–2026</p>
+</footer>
+
+</body>
+</html>
